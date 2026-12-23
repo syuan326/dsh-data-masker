@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Reversible data masker",
+    "description": "Applies deterministic pseudonymization to emails, phone numbers, IDs, IPs, tokens, and custom business entities while preserving relational joins. Mapping vaults stay local with 0600 permissions and can be unmasked or purged anytime."
+  }
+}

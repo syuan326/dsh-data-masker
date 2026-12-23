@@ -1,0 +1,14 @@
+# DeepSeek Harness bundle patch for dsh-data-masker
+# 纯后端业务数据一致性可逆脱敏插件：本地维护假名映射库，分析完成后一键还原真实业务名称
+- insert:
+    - id: data-masker
+      name: dsh-data-masker
+      config:
+        vaultRetentionDays: 14
+        maxFileSizeBytes: 10485760
+        enableEmail: true
+        enablePhone: true
+        enableIdCard: true
+        enableIp: true
+        enableSecrets: true
+        defaultEntities: []
